@@ -1,9 +1,9 @@
-# Tikora Wallpaper acceptance gates
+# Wallpaper repository acceptance
 
-- [ ] Every catalog entry has an original, cleared, optimized media asset and metadata.
-- [ ] Preview and playback/rendering work on supported Android and web devices.
-- [ ] Select, favorite, reset, and persistence behavior pass signed-in and signed-out tests.
-- [ ] TIKORA shared-session integration verified; no separate login or duplicated account system.
-- [ ] Accessibility, reduced-motion, volume, mute, and error-state behavior verified as applicable.
-- [ ] Asset licensing, attribution, size, format, and performance checks pass.
-- [ ] CI, production build, deployment, and end-to-end acceptance pass.
+- Catalog IDs remain stable; asset paths stay under `assets/wallpapers/`.
+- Every item marked `ready` has a real file, verified dimensions, format, and license record.
+- Preview supports portrait, landscape, and device crop without stretching.
+- Search, category filters, favorites, selection, reset, and fit preferences work.
+- User preferences are account-scoped when consumed by a host app; local storage is only a local preview fallback.
+- No asset is described as available while its catalog status is `planned`.
+- Verify keyboard access, reduced motion, mobile layout, and large-image loading.
