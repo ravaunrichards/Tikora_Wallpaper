@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "product": "Tikora Wallpaper",
+  "items": [
+    {
+      "id": "aurora-flow",
+      "name": "Aurora Flow",
+      "category": "Abstract",
+      "asset": "assets/audio/aurora-flow.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "pink-nebula",
+      "name": "Pink Nebula",
+      "category": "Abstract",
+      "asset": "assets/audio/pink-nebula.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "ocean-glass",
+      "name": "Ocean Glass",
+      "category": "Nature",
+      "asset": "assets/audio/ocean-glass.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "category": "Nature",
+      "asset": "assets/audio/golden-hour.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "midnight-grid",
+      "name": "Midnight Grid",
+      "category": "Minimal",
+      "asset": "assets/audio/midnight-grid.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "violet-dream",
+      "name": "Violet Dream",
+      "category": "Minimal",
+      "asset": "assets/audio/violet-dream.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "coral-wave",
+      "name": "Coral Wave",
+      "category": "Nature",
+      "asset": "assets/audio/coral-wave.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "emerald-night",
+      "name": "Emerald Night",
+      "category": "Nature",
+      "asset": "assets/audio/emerald-night.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "solar-flare",
+      "name": "Solar Flare",
+      "category": "Space",
+      "asset": "assets/audio/solar-flare.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "glacier-blue",
+      "name": "Glacier Blue",
+      "category": "Nature",
+      "asset": "assets/audio/glacier-blue.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "prism-bloom",
+      "name": "Prism Bloom",
+      "category": "Abstract",
+      "asset": "assets/audio/prism-bloom.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "monochrome-studio",
+      "name": "Monochrome Studio",
+      "category": "Minimal",
+      "asset": "assets/audio/monochrome-studio.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    }
+  ]
+}
